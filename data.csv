@@ -1,0 +1,41 @@
+text,category
+swiggy pizza,Food
+zomato biryani,Food
+uber ride,Travel
+bus ticket,Travel
+amazon shopping,Shopping
+flipkart order,Shopping
+doctor visit,Health
+hospital bill,Health
+netflix subscription,Entertainment
+movie ticket,Entertainment
+text,category
+swiggy pizza,Food
+zomato biryani,Food
+burger king order,Food
+restaurant dinner,Food
+coffee shop bill,Food
+
+uber ride,Travel
+bus ticket,Travel
+train booking,Travel
+flight ticket,Travel
+auto fare,Travel
+
+amazon shopping,Shopping
+flipkart order,Shopping
+myntra clothes,Shopping
+mobile purchase,Shopping
+watch shopping,Shopping
+
+doctor visit,Health
+hospital bill,Health
+medical shop,Health
+pharmacy purchase,Health
+health checkup,Health
+
+netflix subscription,Entertainment
+movie ticket,Entertainment
+spotify premium,Entertainment
+game purchase,Entertainment
+youtube subscription,Entertainment
